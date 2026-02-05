@@ -9,7 +9,7 @@ opencv-python
 einops
 gradio
 
-transformers==4.50
+transformers==4.53.0
 diffusers[torch]
 datasets
 evaluate
